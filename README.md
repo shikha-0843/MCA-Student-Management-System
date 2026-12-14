@@ -1,14 +1,13 @@
 # MCA Student Management System
 
-A web-based Student Management System developed using PHP and MySQL as an MCA academic project. The application provides separate Admin and Student login systems to manage student records, attendance, and academic marks.
+A web-based Student Management System developed using PHP and MySQL as an MCA academic project. It provides separate Admin and Student login systems to manage student records, attendance, and academic marks.
 
 ## Features
 
 ### Admin Module
-- Admin Login
-- Admin Dashboard
+- Admin Login and Dashboard
 - Add, Edit, View and Delete Student Records
-- Manage Student Attendance
+- Mark and View Student Attendance
 - Add, Edit and View Student Marks
 
 ### Student Module
@@ -27,48 +26,48 @@ A web-based Student Management System developed using PHP and MySQL as an MCA ac
 ## Project Screenshots
 
 ### 1. Home Page
-![Home Page](home_page.png)
+![Home Page](1.home_page.png)
 
 ### 2. Admin Login
-![Admin Login](admin_login.png)
+![Admin Login](2.admin_login.png)
 
 ### 3. Admin Dashboard
-![Admin Dashboard](admin_dashboard.png)
+![Admin Dashboard](3.admin_dashboard.png)
 
 ### 4. Add Student
-![Add Student](add_student.png)
+![Add Student](4.add_student.png)
 
 ### 5. View Students
-![View Students](view_students.png)
+![View Students](5.view_students.png)
 
 ### 6. Attendance Management
-![Attendance](attendance.png)
+![Attendance](6.attendance.png)
 
 ### 7. Marks Management
-![Add Marks](add_marks.png)
+![Add Marks](7.add_marks.png)
 
 ### 8. Student Login
-![Student Login](student_login.png)
+![Student Login](8.student_login.png)
 
 ### 9. Student Dashboard
-![Student Dashboard](student_dashboard.png)
+![Student Dashboard](9.student_dashboard.png)
 
 ## Installation and Setup
 
-1. Install XAMPP on your computer.
+1. Install XAMPP.
 2. Copy the project folder into the `htdocs` directory.
 3. Start Apache and MySQL.
 4. Open phpMyAdmin.
 5. Create a database named `student_management`.
 6. Import the project database SQL file.
-7. Check the database settings in `config.php`.
-8. Open the project in your browser:
+7. Verify the database settings in `config.php`.
+8. Open the following URL in your browser:
 
    `http://localhost/student_management/`
 
 ## Project Purpose
 
-This project was developed to understand PHP-based web development, MySQL database connectivity, CRUD operations, session management, and basic role-based login functionality.
+This project was developed to gain practical understanding of PHP web development, MySQL database connectivity, CRUD operations, session management, and login functionality.
 
 ## Developed By
 
